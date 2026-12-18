@@ -206,7 +206,7 @@ h2 em{font-style:italic;font-weight:400;color:${C.goldDeep}}
 .brand b{display:block;font-family:Fraunces,serif;font-size:15pt;font-weight:600}
 .brand span{font-size:7.6pt;letter-spacing:.14em;text-transform:uppercase;color:#B9C7DB}
 .fitur-tag{margin-left:auto;border:.35mm solid ${C.gold};color:${C.gold};border-radius:20mm;padding:2mm 4.5mm;font-size:7.4pt;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
-.cover .hero{position:absolute;top:50mm;left:16mm;right:16mm}
+.cover .hero{position:absolute;top:44mm;left:16mm;right:16mm}
 .cover .hero .eyebrow{color:${C.gold}}
 .cover h1{font-size:44pt;line-height:1.02;margin:5mm 0 6mm;color:#fff}
 .cover h1 em{font-style:italic;font-weight:400;color:${C.gold}}
@@ -223,17 +223,17 @@ h2 em{font-style:italic;font-weight:400;color:${C.goldDeep}}
 .meet .d{font-size:8.4pt;color:${C.muted}}
 .cover .bottom .wa{font-size:8.4pt;font-weight:700;text-align:right;color:${C.ink};background:${C.gold};padding:3mm 5mm;border-radius:20mm}
 
-.cstats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:12mm;border-top:.3mm solid rgba(255,255,255,.18);padding-top:6mm}
+.cstats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:8mm;border-top:.3mm solid rgba(255,255,255,.18);padding-top:6mm}
 .cstats div{padding:0 4mm;border-left:.3mm solid rgba(212,162,76,.5)}
 .cstats div:first-child{padding-left:0;border-left:0}
 .cstats b{display:block;font-family:Fraunces,serif;font-size:20pt;font-weight:600;color:${C.gold};line-height:1}
 .cstats span{display:block;font-size:7.6pt;color:#C8D3E3;margin-top:1.6mm;line-height:1.4}
 img.ph{width:100%;height:100%;object-fit:cover;display:block}
 .cover .photo{position:absolute;inset:0}
-.cover .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,22,44,.92) 0%,rgba(8,22,44,.82) 45%,rgba(8,22,44,.62) 62%,rgba(8,22,44,0) 80%,rgba(8,22,44,.35) 100%)}
+.cover .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,22,44,.94) 0%,rgba(8,22,44,.9) 48%,rgba(8,22,44,0) 55%)}
 .back .photo{position:absolute;left:0;right:0;bottom:0;height:105mm}
-.back .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,${C.ink} 0%,rgba(11,31,58,.55) 30%,rgba(11,31,58,0) 60%,rgba(11,31,58,.45) 100%)}
-.back .legal{color:#fff !important}
+.back .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,${C.ink} 0%,${C.ink} 8%,rgba(11,31,58,0) 45%)}
+.back .legal{color:#fff !important;background:${C.ink};left:0 !important;right:0 !important;bottom:0 !important;padding:4mm 16mm}
 .back .rating{background:rgba(8,22,44,.72)}
 .cover .top,.cover .hero,.cover .bottom{z-index:2}
 /* P2 */
@@ -368,12 +368,6 @@ tr.hl td:last-child{font-weight:800;color:${C.goldDeep}}
     <div class="rating">
       <div class="big">4,9<small>/5</small></div>
       <div>${stars5}<div class="lbl">Valoración de nuestros viajeros en Tripadvisor</div></div>
-    </div>
-    <div class="cstats">
-      <div><b>3–12</b><span>días · circuitos<br>listos para vender</span></div>
-      <div><b>100&nbsp;%</b><span>local · equipo<br>y base en Djerba</span></div>
-      <div><b>30</b><span>experiencias con<br>salida de Djerba</span></div>
-      <div><b>4</b><span>idiomas · ES, FR,<br>EN y árabe</span></div>
     </div>
   </div>
   <div class="bottom">
