@@ -372,7 +372,7 @@ tr.hl td:last-child{font-weight:800;color:${C.goldDeep}}
     <div class="cstats">
       <div><b>3–12</b><span>días · circuitos<br>listos para vender</span></div>
       <div><b>100&nbsp;%</b><span>local · equipo<br>y base en Djerba</span></div>
-      <div><b>33</b><span>experiencias con<br>salida de Djerba</span></div>
+      <div><b>30</b><span>experiencias con<br>salida de Djerba</span></div>
       <div><b>4</b><span>idiomas · ES, FR,<br>EN y árabe</span></div>
     </div>
   </div>
@@ -396,7 +396,7 @@ tr.hl td:last-child{font-weight:800;color:${C.goldDeep}}
     <div class="kpi ta"><div class="n">4,9<small>/5</small></div>${stars5}<div class="t">Valoración en Tripadvisor</div></div>
     <div class="kpi"><div class="n">100&nbsp;%</div><div class="t">Local: equipo y base en Djerba</div></div>
     <div class="kpi"><div class="n">3–12</div><div class="t">Días · circuitos listos para vender</div></div>
-    <div class="kpi"><div class="n">33</div><div class="t">Experiencias con salida de Djerba</div></div>
+    <div class="kpi"><div class="n">30</div><div class="t">Experiencias con salida de Djerba</div></div>
   </div>
   <div class="strip"><span class="k">Proveedor de</span><span class="pill">Civitatis</span><span class="pill">GetYourGuide</span><span class="pill">Bókun</span><span class="pill">TourHub</span>
     <span class="k" style="margin-left:4mm">Idiomas</span><span class="pill">Español</span><span class="pill">Français</span><span class="pill">English</span><span class="pill">العربية</span></div>
