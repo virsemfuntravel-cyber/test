@@ -9,7 +9,7 @@ const OUT = process.argv[2] || path.join(__dirname, 'catalogo.pdf');
 const C = {
   ink: '#0E3B3F', ink2: '#15504F', sea: '#2A8C8C', seaSoft: '#D7ECE9',
   gold: '#D4A24C', goldDeep: '#B9862F', goldSoft: '#F4E6C8',
-  sand: '#FAF5EC', clay: '#B8553A', text: '#1D2B2C', muted: '#5E6B6A', line: '#E7DDCB',
+  sand: '#FAF5EC', clay: '#9A6F22', text: '#1D2B2C', muted: '#5E6B6A', line: '#E7DDCB',
 };
 
 // ---------- SVG helpers ----------
