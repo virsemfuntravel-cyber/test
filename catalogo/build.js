@@ -7,7 +7,7 @@ const OUT = process.argv[2] || path.join(__dirname, 'catalogo.pdf');
 
 // ---------- Palette ----------
 const C = {
-  ink: '#0E3B3F', ink2: '#15504F', sea: '#2A8C8C', seaSoft: '#D7ECE9',
+  ink: '#0B1F3A', ink2: '#13294B', sea: '#2E5C8A', seaSoft: '#DCE6F2',
   gold: '#D4A24C', goldDeep: '#B9862F', goldSoft: '#F4E6C8',
   sand: '#FAF5EC', clay: '#9A6F22', text: '#1D2B2C', muted: '#5E6B6A', line: '#E7DDCB',
 };
@@ -89,7 +89,7 @@ const scenes = {
     ${dome(290, 140, 40, 22, '#F7E2C2', '#B9784A')}
     ${palm(190, 168, 64, C.ink, .9)} ${palm(370, 150, 50, C.ink, .75)}`),
   cover: `<svg viewBox="0 0 800 420" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
-    <defs><linearGradient id="cs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E3B3F" stop-opacity="0"/><stop offset="1" stop-color="#1F5B57"/></linearGradient>
+    <defs><linearGradient id="cs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1F3A" stop-opacity="0"/><stop offset="1" stop-color="#1A3358"/></linearGradient>
     <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F7D48C"/><stop offset=".7" stop-color="#E9B25A"/><stop offset="1" stop-color="#E9B25A" stop-opacity="0"/></radialGradient></defs>
     <rect width="800" height="420" fill="url(#cs)"/>
     <circle cx="560" cy="210" r="120" fill="url(#sun)"/>
@@ -204,18 +204,18 @@ h2 em{font-style:italic;font-weight:400;color:${C.goldDeep}}
 .cover .top{position:absolute;top:14mm;left:16mm;right:16mm;display:flex;align-items:center;gap:4mm}
 .logo{width:15mm;height:15mm;border-radius:3.5mm;background:${C.gold};color:${C.ink};display:grid;place-items:center;font-family:Fraunces,serif;font-weight:700;font-size:15pt}
 .brand b{display:block;font-family:Fraunces,serif;font-size:15pt;font-weight:600}
-.brand span{font-size:7.6pt;letter-spacing:.14em;text-transform:uppercase;color:#BFD6D2}
+.brand span{font-size:7.6pt;letter-spacing:.14em;text-transform:uppercase;color:#B9C7DB}
 .fitur-tag{margin-left:auto;border:.35mm solid ${C.gold};color:${C.gold};border-radius:20mm;padding:2mm 4.5mm;font-size:7.4pt;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
 .cover .hero{position:absolute;top:50mm;left:16mm;right:16mm}
 .cover .hero .eyebrow{color:${C.gold}}
 .cover h1{font-size:44pt;line-height:1.02;margin:5mm 0 6mm;color:#fff}
 .cover h1 em{font-style:italic;font-weight:400;color:${C.gold}}
-.cover .sub{font-size:11pt;line-height:1.55;color:#D5E5E2;max-width:125mm}
+.cover .sub{font-size:11pt;line-height:1.55;color:#D3DCE9;max-width:125mm}
 .rating{display:inline-flex;align-items:center;gap:4mm;margin-top:8mm;background:rgba(255,255,255,.08);border:.3mm solid rgba(255,255,255,.22);border-radius:4mm;padding:3.5mm 5mm}
 .rating .big{font-family:Fraunces,serif;font-size:26pt;font-weight:600;color:#fff;line-height:1}
-.rating .big small{font-size:12pt;color:#BFD6D2}
+.rating .big small{font-size:12pt;color:#B9C7DB}
 .rating .stars svg{width:4.6mm;height:4.6mm}
-.rating .lbl{font-size:7.6pt;color:#D5E5E2;margin-top:1mm}
+.rating .lbl{font-size:7.6pt;color:#D3DCE9;margin-top:1mm}
 .cover .bottom{position:absolute;left:16mm;right:16mm;bottom:12mm;display:flex;justify-content:space-between;align-items:flex-end;color:${C.ink}}
 .cover .bottom .meet{background:${C.sand};border-radius:4mm;padding:4.5mm 6mm;box-shadow:0 2mm 6mm rgba(0,0,0,.18)}
 .meet .k{font-size:7pt;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:${C.sea}}
@@ -227,14 +227,14 @@ h2 em{font-style:italic;font-weight:400;color:${C.goldDeep}}
 .cstats div{padding:0 4mm;border-left:.3mm solid rgba(212,162,76,.5)}
 .cstats div:first-child{padding-left:0;border-left:0}
 .cstats b{display:block;font-family:Fraunces,serif;font-size:20pt;font-weight:600;color:${C.gold};line-height:1}
-.cstats span{display:block;font-size:7.6pt;color:#C9DDD9;margin-top:1.6mm;line-height:1.4}
+.cstats span{display:block;font-size:7.6pt;color:#C8D3E3;margin-top:1.6mm;line-height:1.4}
 img.ph{width:100%;height:100%;object-fit:cover;display:block}
 .cover .photo{position:absolute;inset:0}
-.cover .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,38,41,.92) 0%,rgba(9,38,41,.82) 45%,rgba(9,38,41,.62) 62%,rgba(9,38,41,0) 80%,rgba(9,38,41,.35) 100%)}
+.cover .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,22,44,.92) 0%,rgba(8,22,44,.82) 45%,rgba(8,22,44,.62) 62%,rgba(8,22,44,0) 80%,rgba(8,22,44,.35) 100%)}
 .back .photo{position:absolute;left:0;right:0;bottom:0;height:105mm}
-.back .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,${C.ink} 0%,rgba(14,59,63,.55) 30%,rgba(14,59,63,0) 60%,rgba(14,59,63,.45) 100%)}
+.back .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,${C.ink} 0%,rgba(11,31,58,.55) 30%,rgba(11,31,58,0) 60%,rgba(11,31,58,.45) 100%)}
 .back .legal{color:#fff !important}
-.back .rating{background:rgba(9,38,41,.72)}
+.back .rating{background:rgba(8,22,44,.72)}
 .cover .top,.cover .hero,.cover .bottom{z-index:2}
 /* P2 */
 .intro{display:grid;grid-template-columns:1.25fr 1fr;gap:10mm;align-items:end}
@@ -244,8 +244,8 @@ img.ph{width:100%;height:100%;object-fit:cover;display:block}
 .kpi .n{font-family:Fraunces,serif;font-size:24pt;font-weight:600;color:${C.ink};line-height:1}
 .kpi .t{font-size:7.8pt;color:${C.muted};margin-top:2mm}
 .kpi.ta{background:${C.ink};border-color:${C.ink};color:#fff}
-.kpi.ta .n{color:#fff}.kpi.ta .n small{font-size:12pt;color:#9FC2BD}
-.kpi.ta .t{color:#C9DDD9}
+.kpi.ta .n{color:#fff}.kpi.ta .n small{font-size:12pt;color:#9FB1CC}
+.kpi.ta .t{color:#C8D3E3}
 .kpi.ta .stars{margin-top:2mm}
 .strip{display:flex;flex-wrap:wrap;gap:2mm;align-items:center;font-size:7.6pt}
 .strip .k{font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:${C.muted};margin-right:1mm;font-size:6.8pt}
@@ -259,7 +259,7 @@ img.ph{width:100%;height:100%;object-fit:cover;display:block}
 .reason .n span{font-family:Manrope;font-size:8.6pt;font-weight:800;color:${C.sea};margin-left:1.5mm;letter-spacing:0}
 .reason p{font-size:8.4pt;color:${C.muted};margin-top:1.6mm}
 .reason.hl{background:${C.ink};border-color:${C.ink}}
-.reason.hl .n{color:#fff}.reason.hl .n span{color:${C.gold}}.reason.hl p{color:#C9DDD9}
+.reason.hl .n{color:#fff}.reason.hl .n span{color:${C.gold}}.reason.hl p{color:#C8D3E3}
 .reason.hl .i{background:rgba(212,162,76,.18);color:${C.gold}}
 
 .promise{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;margin-top:8mm;background:${C.goldSoft};border-radius:4mm;padding:6mm 7mm}
@@ -300,7 +300,7 @@ img.ph{width:100%;height:100%;object-fit:cover;display:block}
 .exc h2{color:#fff;font-size:20pt}
 .exc h2 em{color:${C.gold}}
 .exc .eyebrow{color:${C.gold}}
-.exc p{font-size:8.6pt;color:#C9DDD9;margin-top:2mm}
+.exc p{font-size:8.6pt;color:#C8D3E3;margin-top:2mm}
 .exc .cats{display:flex;flex-direction:column;gap:3.4mm}
 .cat .k{font-size:6.8pt;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:${C.gold};margin-bottom:1.4mm}
 .cat .chips{display:flex;flex-wrap:wrap;gap:1.6mm}
@@ -336,12 +336,12 @@ tr.hl td:last-child{font-weight:800;color:${C.goldDeep}}
 .back .eyebrow{color:${C.gold}}
 .back h2{color:#fff;font-size:38pt;line-height:1.04;margin:5mm 0 5mm}
 .back h2 em{color:${C.gold}}
-.back .sub{font-size:10.5pt;color:#D5E5E2;max-width:140mm}
+.back .sub{font-size:10.5pt;color:#D3DCE9;max-width:140mm}
 .agenda{display:grid;grid-template-columns:repeat(3,1fr);gap:3.5mm;margin-top:9mm}
 .ag{border:.3mm solid rgba(255,255,255,.2);border-radius:3.5mm;padding:4.5mm;background:rgba(255,255,255,.05)}
 .ag .k{font-size:6.8pt;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:${C.gold}}
 .ag .v{font-family:Fraunces,serif;font-size:12.5pt;font-weight:600;margin-top:1.2mm}
-.ag .d{font-size:8pt;color:#C9DDD9;margin-top:.6mm}
+.ag .d{font-size:8pt;color:#C8D3E3;margin-top:.6mm}
 .contact{display:grid;grid-template-columns:1fr auto auto;gap:6mm;margin-top:9mm;background:${C.sand};color:${C.ink};border-radius:5mm;padding:7mm;align-items:center}
 .contact .row{display:flex;align-items:center;gap:3mm;font-size:9.4pt;font-weight:700;padding:1.6mm 0}
 .contact .row svg{width:4.6mm;height:4.6mm;color:${C.sea};flex:none}
