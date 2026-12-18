@@ -103,6 +103,9 @@ const scenes = {
   </svg>`,
 };
 
+// ---------- Photos ----------
+const PHDIR = process.env.PHOTOS || path.join(__dirname, 'photos');
+const ph = (n) => { const f = path.join(PHDIR, n + '.jpg'); return fs.existsSync(f) ? `<img class="ph" src="file://${f}" alt="">` : (scenes[n] || ''); };
 // ---------- Icons ----------
 const ic = {
   star: `<svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2 6.1 20.5l1.3-6.6L2.5 9.4l6.6-.8z" fill="currentColor"/></svg>`,
@@ -124,7 +127,7 @@ const circuits = [
   { d: '3 días', s: 'mosespa', t: 'Sáhara, Star Wars y oasis de montaña', h: ['Matmata', 'Chott el Djerid', 'Mos Espa en Tozeur', 'Chebika y Tamerza en 4x4'], o: 'Salida Djerba o Douz' },
   { d: '4 días', s: 'ksour', t: 'Tesoros del Sur', h: ['Ksour bereberes', 'Tataouine', 'Dunas de Douz', 'Oasis de Tozeur'], o: 'Salida Djerba o Douz' },
   { d: '5 días', s: 'eljem', t: 'Desierto y Patrimonio', h: ['Anfiteatro de El Jem', 'Matmata', 'Douz y Tozeur', 'Kairuán'], o: 'Salida Djerba o Douz' },
-  { d: '8 días', s: 'sidibou', t: 'Gran Tour de Túnez · esencial', h: ['Túnez y Sidi Bou Said', 'Kairuán · El Jem · Zaghouan', 'Tozeur · Douz · Matmata', 'Día de playa en Hammamet'], o: 'Salida Túnez · grupos e individuales' },
+  { d: '8 días', s: 'kairouan', t: 'Gran Tour de Túnez · esencial', h: ['Túnez y Sidi Bou Said', 'Kairuán · El Jem · Zaghouan', 'Tozeur · Douz · Matmata', 'Día de playa en Hammamet'], o: 'Salida Túnez · grupos e individuales' },
 ];
 const grand = [
   ['1', 'Llegada a Túnez'], ['2', 'Medina, Bardo, Cartago, Sidi Bou Said'], ['3', 'Dougga y Kairuán'],
@@ -225,6 +228,14 @@ h2 em{font-style:italic;font-weight:400;color:${C.goldDeep}}
 .cstats div:first-child{padding-left:0;border-left:0}
 .cstats b{display:block;font-family:Fraunces,serif;font-size:20pt;font-weight:600;color:${C.gold};line-height:1}
 .cstats span{display:block;font-size:7.6pt;color:#C9DDD9;margin-top:1.6mm;line-height:1.4}
+img.ph{width:100%;height:100%;object-fit:cover;display:block}
+.cover .photo{position:absolute;inset:0}
+.cover .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,38,41,.92) 0%,rgba(9,38,41,.82) 45%,rgba(9,38,41,.62) 62%,rgba(9,38,41,0) 80%,rgba(9,38,41,.35) 100%)}
+.back .photo{position:absolute;left:0;right:0;bottom:0;height:105mm}
+.back .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,${C.ink} 0%,rgba(14,59,63,.55) 30%,rgba(14,59,63,0) 60%,rgba(14,59,63,.45) 100%)}
+.back .legal{color:#fff !important}
+.back .rating{background:rgba(9,38,41,.72)}
+.cover .top,.cover .hero,.cover .bottom{z-index:2}
 /* P2 */
 .intro{display:grid;grid-template-columns:1.25fr 1fr;gap:10mm;align-items:end}
 .intro p{font-size:10pt;color:${C.muted}}
@@ -268,7 +279,7 @@ h2 em{font-style:italic;font-weight:400;color:${C.goldDeep}}
 .feat .foot{padding-top:2.2mm;border-top:.3mm dashed ${C.line};display:flex;justify-content:space-between;font-size:7.4pt;font-weight:700;margin-top:2.6mm}
 .feat .foot .p{color:${C.clay}}.feat .foot .q{color:${C.ink}}
 .card{background:#fff;border-radius:3.5mm;overflow:hidden;border:.3mm solid ${C.line};display:flex;flex-direction:column}
-.card .img{height:25mm;position:relative}
+.card .img{height:28mm;position:relative}
 .card .img svg{width:100%;height:100%;display:block}
 .badge{position:absolute;top:3mm;left:3mm;background:${C.ink};color:#fff;font-size:7pt;font-weight:800;letter-spacing:.06em;padding:1.2mm 2.8mm;border-radius:20mm}
 .card .body{padding:3.8mm 4.5mm 4mm;display:flex;flex-direction:column;flex:1}
@@ -338,13 +349,13 @@ tr.hl td:last-child{font-weight:800;color:${C.goldDeep}}
 .qr{text-align:center;font-size:6.8pt;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:${C.muted}}
 .qr .box{width:28mm;height:28mm;background:#fff;border-radius:3mm;padding:2.5mm;border:.3mm solid ${C.line};margin-bottom:1.8mm}
 .qr svg{width:100%;height:100%;display:block}
-.back .legal{position:absolute;left:16mm;right:16mm;bottom:8mm;display:flex;justify-content:space-between;font-size:6.8pt;color:${C.ink};font-weight:700}
+.back .legal{position:absolute;z-index:2;left:16mm;right:16mm;bottom:8mm;display:flex;justify-content:space-between;font-size:6.8pt;color:${C.ink};font-weight:700}
 .back .rating{margin-top:0}
 </style></head><body>
 
 <!-- 1 COVER -->
 <section class="page cover">
-  <div class="art">${scenes.cover}</div>
+  <div class="photo">${ph('cover')}</div>
   <div class="top">
     <div class="logo">VS</div>
     <div class="brand"><b>VirSem Fun &amp; Travel</b><span>DMC receptivo en Túnez · sede en Djerba</span></div>
@@ -412,13 +423,13 @@ tr.hl td:last-child{font-weight:800;color:${C.goldDeep}}
   <div class="eyebrow">Nuestros circuitos</div>
   <h2>Programas <em>listos para vender</em></h2>
   <p class="lead">Salidas desde Djerba, Túnez, Sousse o Hammamet. Cada programa se adapta a su cliente: fechas, hoteles, idioma y ritmo.</p>
-  <div class="feat"><div class="img">${scenes.grand}<span class="badge">12 días</span><span class="badge new">Nuevo 2027</span></div><div class="body">
+  <div class="feat"><div class="img">${ph('grand')}<span class="badge">12 días</span><span class="badge new">Nuevo 2027</span></div><div class="body">
     <h3>Gran Tour de Túnez · de norte a sur</h3>
     <div class="from">${ic.pin}Llegada a Túnez · regreso desde Djerba · grupos e individuales</div>
     <ol>${grand.map(([d, x]) => `<li><b>D${d}</b>${x}</li>`).join('')}</ol>
     <div class="foot"><span class="p">Tarifa neta B2B bajo petición</span><span class="q">Programa detallado →</span></div></div></div>
   <div class="grid6">
-    ${circuits.map(c => `<div class="card"><div class="img">${scenes[c.s]}<span class="badge">${c.d}</span></div><div class="body">
+    ${circuits.map(c => `<div class="card"><div class="img">${ph(c.s)}<span class="badge">${c.d}</span></div><div class="body">
       <h3>${c.t}</h3><ul>${c.h.map(x => `<li>${x}</li>`).join('')}</ul>
       <div class="from">${ic.pin}${c.o}</div>
       <div class="foot"><span class="p">Tarifa neta B2B bajo petición</span><span class="q">Programa detallado →</span></div></div></div>`).join('')}
@@ -464,7 +475,7 @@ tr.hl td:last-child{font-weight:800;color:${C.goldDeep}}
 
 <!-- 6 BACK -->
 <section class="page back">
-  <div class="art">${scenes.cover}</div>
+  <div class="photo">${ph('djerba')}</div>
   <div class="top" style="position:absolute;top:14mm;left:16mm;right:16mm;display:flex;align-items:center;gap:4mm">
     <div class="logo">VS</div>
     <div class="brand"><b>VirSem Fun &amp; Travel</b><span>DMC receptivo en Túnez · sede en Djerba</span></div>
