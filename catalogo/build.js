@@ -353,14 +353,14 @@ tr.hl td:last-child{font-weight:800;color:${C.goldDeep}}
   <div class="hero">
     <div class="eyebrow">Catálogo profesional 2027 · Agencias y turoperadores</div>
     <h1>Túnez de norte a sur,<br>del Mediterráneo<br>al <em>Sáhara.</em></h1>
-    <p class="sub">Circuitos a medida, grupos de 5 a 40 personas todo incluido, excursiones privadas y traslados. Desde Djerba, sin intermediarios, con tarifas netas para agencias.</p>
+    <p class="sub">Circuitos a medida, viajes de grupo todo incluido, excursiones privadas y traslados. Desde Djerba, sin intermediarios, con tarifas netas para agencias.</p>
     <div class="rating">
       <div class="big">4,9<small>/5</small></div>
       <div>${stars5}<div class="lbl">Valoración de nuestros viajeros en Tripadvisor</div></div>
     </div>
     <div class="cstats">
       <div><b>3–12</b><span>días · circuitos<br>listos para vender</span></div>
-      <div><b>5–40</b><span>pax por grupo,<br>todo incluido</span></div>
+      <div><b>100&nbsp;%</b><span>local · equipo<br>y base en Djerba</span></div>
       <div><b>33</b><span>experiencias con<br>salida de Djerba</span></div>
       <div><b>4</b><span>idiomas · ES, FR,<br>EN y árabe</span></div>
     </div>
@@ -384,7 +384,7 @@ tr.hl td:last-child{font-weight:800;color:${C.goldDeep}}
   <div class="kpis">
     <div class="kpi ta"><div class="n">4,9<small>/5</small></div>${stars5}<div class="t">Valoración en Tripadvisor</div></div>
     <div class="kpi"><div class="n">100&nbsp;%</div><div class="t">Local: equipo y base en Djerba</div></div>
-    <div class="kpi"><div class="n">5–40</div><div class="t">Pax por grupo, todo incluido</div></div>
+    <div class="kpi"><div class="n">3–12</div><div class="t">Días · circuitos listos para vender</div></div>
     <div class="kpi"><div class="n">33</div><div class="t">Experiencias con salida de Djerba</div></div>
   </div>
   <div class="strip"><span class="k">Proveedor de</span><span class="pill">Civitatis</span><span class="pill">GetYourGuide</span><span class="pill">Bókun</span><span class="pill">TourHub</span>
@@ -439,11 +439,11 @@ tr.hl td:last-child{font-weight:800;color:${C.goldDeep}}
     </div>
     <div class="cats">${excursions.map(([k, xs]) => `<div class="cat"><div class="k">${k}</div><div class="chips">${xs.map(x => `<span class="chip">${x}</span>`).join('')}</div></div>`).join('')}</div>
   </div>
-  <div style="margin-top:9mm" class="eyebrow">Viajes de grupo · 5 a 40 pax</div>
+  <div style="margin-top:9mm" class="eyebrow">Viajes de grupo</div>
   <h2>Historia, cultura y desierto. <em>Todo incluido.</em></h2>
   <p class="lead">Cada grupo se gestiona con un interlocutor único, desde la cotización hasta el regreso.</p>
   <div class="incl">${included.map(x => `<div class="inc"><span class="c">${ic.check}</span>${x}</div>`).join('')}</div>
-  <div class="groupband"><div class="n">5 – 40 pax</div><p>Grupos culturales, asociaciones, colegios profesionales, incentivos y viajes de fin de curso. Cotización por tramos de grupo y temporada.</p></div>
+  <div class="groupband"><div class="n">Grupos a medida</div><p>Grupos culturales, asociaciones, colegios profesionales, incentivos y viajes de fin de curso. Cotización por tramos de grupo y temporada.</p></div>
   ${footer(4)}
 </section>
 
