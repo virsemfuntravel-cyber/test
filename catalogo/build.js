@@ -133,7 +133,6 @@ const grand = [
   ['10', 'Djerba: Guellala, Ajim, Houmt Souk'], ['11', 'Djerba: día libre o en barco'], ['12', 'Salida desde Djerba'],
 ];
 const excursions = [
-  ['Desierto y Star Wars', ['Safari Sáhara de 1 día', 'Ksar Ghilane en 4x4', 'Star Wars Djerba']],
   ['Mar y naturaleza', ['Barco pirata a la Isla de los Flamencos', 'Crucero a las islas Bibane', 'Avistamiento de delfines', 'Buceo y parasailing']],
   ['Cultura y gastronomía', ['Djerba en un día', 'Clase de cocina tunecina', 'Ruta gastronómica por los zocos', 'Noche oriental con música']],
   ['Aventura', ['Quad y buggy', 'Paseo en camello']],
@@ -394,7 +393,7 @@ tr.hl td:last-child{font-weight:800;color:${C.goldDeep}}
   <div class="eyebrow">Por qué vender Túnez en 2027</div>
   <h2>Cuatro motivos para <em>programar Túnez</em> este año</h2>
   <div class="reasons">
-    <div class="reason"><div class="i">${ic.star}</div><div><div class="n">50<span>años de Star Wars</span></div><p>1977–2027: Mos Espa, Mos Eisley, Matmata y Ksar Hadada, en circuitos de 3 a 12 días y en excursión desde Djerba. El aniversario que sus clientes querrán vivir en los decorados originales.</p></div></div>
+    <div class="reason"><div class="i">${ic.star}</div><div><div class="n">50<span>años de Star Wars</span></div><p>1977–2027: Mos Espa, Mos Eisley, Matmata y Ksar Hadada, en circuitos de 3 a 12 días. El aniversario que sus clientes querrán vivir en los decorados originales.</p></div></div>
     <div class="reason"><div class="i">${ic.column}</div><div><div class="n">2027<span>Capital del Turismo Árabe</span></div><p>Un año de visibilidad para la cultura tunecina: Cartago, Kairuán, El Jem, Dougga.</p></div></div>
     <div class="reason hl"><div class="i">${ic.eclipse}</div><div><div class="n">2 ago<span>Eclipse total de sol</span></div><p>Noche en el desierto y observación del eclipse. Plazas limitadas: reserve pronto para sus grupos.</p></div></div>
     <div class="reason"><div class="i">${ic.plane}</div><div><div class="n">Djerba<span>puerta del Sáhara</span></div><p>Más vuelos desde la Península. Sus clientes de playa, a un día del desierto.</p></div></div>
